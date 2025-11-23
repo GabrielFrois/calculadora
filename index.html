@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="src/styles.css">
+    <title>Calculadora</title>
+</head>
+
+<body class="bg-dark d-flex align-items-center justify-content-center min-vh-100">
+    <div class="container-fluid" style="max-width: 400px;">
+        <div class="card shadow-lg calculadora-card">
+
+            <div class="card-header border-0 bg-transparent pt-3 pb-0 px-3">
+                <input type="text" id="display" class="form-control display-screen text-end" readonly placeholder="0">
+            </div>
+
+            <div class="card-body p-3">
+
+                <div class="row g-2 mb-2">
+                    <div class="col-3"><button class="btn btn-func-top w-100 fw-bold"
+                            onclick="limparDisplay()">AC</button></div>
+                    <div class="col-3"><button class="btn btn-func-top w-100 fw-bold"
+                            onclick="apagarUltimo()">⌫</button></div>
+                    <div class="col-3"><button class="btn btn-func-sec w-100 fw-bold"
+                            onclick="adicionarCaracter('(')">(</button></div>
+                    <div class="col-3"><button class="btn btn-func-sec w-100 fw-bold"
+                            onclick="adicionarCaracter(')')">)</button></div>
+                </div>
+
+                <div class="row g-2 mb-2">
+                    <div class="col-3"><button class="btn btn-func-sec w-100"
+                            onclick="adicionarFuncao('sin')">sin</button></div>
+                    <div class="col-3"><button class="btn btn-func-sec w-100"
+                            onclick="adicionarFuncao('cos')">cos</button></div>
+                    <div class="col-3"><button class="btn btn-func-sec w-100"
+                            onclick="adicionarFuncao('tan')">tan</button></div>
+                    <div class="col-3"><button class="btn btn-func-sec w-100"
+                            onclick="adicionarFuncao('log')">log</button></div>
+                </div>
+
+                <div class="row g-2 mb-2">
+                    <div class="col-3"><button class="btn btn-func-sec w-100"
+                            onclick="adicionarFuncao('sqrt')">√</button></div>
+                    <div class="col-3"><button class="btn btn-func-sec w-100"
+                            onclick="adicionarCaracter('π')">π</button></div>
+                    <div class="col-3"><button class="btn btn-func-sec w-100"
+                            onclick="adicionarCaracter('**')">^</button></div>
+                    <div class="col-3"><button class="btn btn-operator w-100 fw-bold"
+                            onclick="adicionarCaracter('/')">÷</button></div>
+                </div>
+
+                <div class="row g-2 mb-2">
+                    <div class="col-3"><button class="btn btn-number w-100 fw-bold"
+                            onclick="adicionarCaracter('7')">7</button></div>
+                    <div class="col-3"><button class="btn btn-number w-100 fw-bold"
+                            onclick="adicionarCaracter('8')">8</button></div>
+                    <div class="col-3"><button class="btn btn-number w-100 fw-bold"
+                            onclick="adicionarCaracter('9')">9</button></div>
+                    <div class="col-3"><button class="btn btn-operator w-100 fw-bold"
+                            onclick="adicionarCaracter('*')">×</button></div>
+                </div>
+
+                <div class="row g-2 mb-2">
+                    <div class="col-3"><button class="btn btn-number w-100 fw-bold"
+                            onclick="adicionarCaracter('4')">4</button></div>
+                    <div class="col-3"><button class="btn btn-number w-100 fw-bold"
+                            onclick="adicionarCaracter('5')">5</button></div>
+                    <div class="col-3"><button class="btn btn-number w-100 fw-bold"
+                            onclick="adicionarCaracter('6')">6</button></div>
+                    <div class="col-3"><button class="btn btn-operator w-100 fw-bold"
+                            onclick="adicionarCaracter('-')">-</button></div>
+                </div>
+
+                <div class="row g-2 mb-2">
+                    <div class="col-3"><button class="btn btn-number w-100 fw-bold"
+                            onclick="adicionarCaracter('1')">1</button></div>
+                    <div class="col-3"><button class="btn btn-number w-100 fw-bold"
+                            onclick="adicionarCaracter('2')">2</button></div>
+                    <div class="col-3"><button class="btn btn-number w-100 fw-bold"
+                            onclick="adicionarCaracter('3')">3</button></div>
+                    <div class="col-3"><button class="btn btn-operator w-100 fw-bold"
+                            onclick="adicionarCaracter('+')">+</button></div>
+                </div>
+
+                <div class="row g-2">
+                    <div class="col-6"><button class="btn btn-number w-100 fw-bold"
+                            onclick="adicionarCaracter('0')">0</button></div>
+                    <div class="col-3"><button class="btn btn-number w-100 fw-bold"
+                            onclick="adicionarCaracter('.')">.</button></div>
+                    <div class="col-3"><button class="btn btn-equal w-100 fw-bold" onclick="calcular()">=</button></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="src/script.js"></script>
+</body>
+
+</html>

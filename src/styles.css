@@ -1,0 +1,99 @@
+/* Fundo */
+body {
+  background-color: #121212 !important;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+
+.calculadora-card {
+  background-color: #1e1e1e;
+  border-radius: 25px;
+  border: 1px solid #333;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.display-screen {
+  background-color: transparent;
+  color: #fff;
+  font-size: 2.5rem;
+  border: none;
+  height: 70px;
+  padding-right: 5px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+}
+
+.display-screen:focus {
+  background-color: transparent;
+  color: #fff;
+  box-shadow: none;
+}
+
+.display-screen::placeholder {
+  color: #555;
+}
+
+.btn {
+  height: 50px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn-number {
+  background-color: #2d2d2d;
+  color: #fff;
+}
+.btn-number:hover {
+  background-color: #3d3d3d;
+  color: #fff;
+}
+
+.btn-operator {
+  background-color: #ff9f0a;
+  color: #fff;
+  font-size: 1.3rem;
+}
+.btn-operator:hover {
+  background-color: #ffb03b;
+  color: #fff;
+}
+
+.btn-equal {
+  background-color: #34c759;
+  color: #fff;
+  font-size: 1.3rem;
+}
+.btn-equal:hover {
+  background-color: #46d669;
+  color: #fff;
+}
+
+.btn-func-sec {
+  background-color: #3a3a3c;
+  color: #fff;
+  font-size: 0.9rem;
+}
+.btn-func-sec:hover {
+  background-color: #4a4a4c;
+  color: #fff;
+}
+
+.btn-func-top {
+  background-color: #a5a5a5;
+  color: #000;
+  font-size: 1rem;
+}
+.btn-func-top:hover {
+  background-color: #d4d4d2;
+  color: #000;
+}
